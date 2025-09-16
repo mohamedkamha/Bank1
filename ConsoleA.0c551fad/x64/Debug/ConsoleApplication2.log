@@ -1,0 +1,5 @@
+﻿  ConsoleApplication2.cpp
+C:\Users\mohamed ahmed\Desktop\git hub\ConsoleApplication2\ConsoleApplication2.cpp(42,32): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+C:\Users\mohamed ahmed\Desktop\git hub\ConsoleApplication2\ConsoleApplication2.cpp(929,21): warning C4566: character represented by universal-character-name '\u274C' cannot be represented in the current code page (1256)
+C:\Users\mohamed ahmed\Desktop\git hub\ConsoleApplication2\ConsoleApplication2.cpp(1056,25): warning C4566: character represented by universal-character-name '\u274C' cannot be represented in the current code page (1256)
+  ConsoleApplication2.vcxproj -> C:\Users\mohamed ahmed\Desktop\git hub\ConsoleApplication2\x64\Debug\ConsoleApplication2.exe
